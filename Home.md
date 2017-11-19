@@ -34,7 +34,20 @@
 * Linked all the modules.
 
 ### Week 11 (October 21- 27, 2017)
-* Started Reading about some other cryptography implementation for comparasion.
+* Started Reading about some other cryptography implementation for comparison.
+
+### Week 12 (October 28- November 3, 2017)
+* Started AES program coding for comparison with DNA.
+
+### Week 13 (November 4- November 10, 2017)
+* Successfully Implemented AES cryptography.
+* collected the result for different size files.
+* Plotted Graph between encryption, decryption time and file size for DNA and AES.
+
+### Week 14 (November 11- November 17, 2017)
+* Successfully implemented and submitted the project.
+
+
 
 
 
